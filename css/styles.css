@@ -1,0 +1,145 @@
+
+/* === Medical palette & logo area (added) === */
+:root{
+  --md-primary: #0077b6;         /* medium blue */
+  --md-primary-600:#008cba;      /* brighter blue */
+  --md-accent: #2ec4b6;          /* teal green */
+  --md-soft-blue: #cbe7f3;       /* very light blue */
+  --md-soft-green:#a8e6cf;       /* very light green */
+  --md-text: #0b2a3b;            /* deep blue for text */
+  --md-bg: linear-gradient(135deg, #cbe7f3, #a8e6cf);
+  --md-card-bg: #ffffffcc;
+  --md-shadow: 0 8px 24px rgba(30, 60, 90, 0.12);
+}
+
+body{
+  background: var(--md-bg);
+  color: var(--md-text);
+  font-family: 'Open Sans', system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji','Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', sans-serif;
+}
+
+/* Logo hero section */
+.logo-hero{
+  display: grid;
+  place-items: center;
+  padding: clamp(48px, 8vw, 96px) 16px;
+}
+
+.logo-box{
+  background: var(--md-card-bg);
+  backdrop-filter: blur(6px);
+  border-radius: 24px;
+  box-shadow: var(--md-shadow);
+  padding: clamp(24px, 6vw, 40px);
+  text-align: center;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.logo-img{
+  width: clamp(96px, 18vw, 160px);
+  height: auto;
+  display: block;
+  margin: 0 auto 12px;
+  filter: drop-shadow(0 4px 10px rgba(0,0,0,0.08));
+}
+
+.logo-title{
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  font-size: clamp(24px, 4vw, 36px);
+  color: var(--md-primary);
+}
+
+.logo-subtitle{
+  margin: 4px 0 0 0;
+  font-size: clamp(14px, 2.2vw, 16px);
+  color: #1b3a4b;
+  opacity: 0.9;
+}
+
+/* Buttons & interactive elements (subtle recolor) */
+button, .btn, .button{
+  background: linear-gradient(135deg, var(--md-primary), var(--md-primary-600));
+  color: #fff;
+  border: none;
+  border-radius: 14px;
+  padding: 10px 16px;
+  box-shadow: 0 6px 18px rgba(0, 119, 182, 0.25);
+}
+button:hover, .btn:hover, .button:hover{
+  transform: translateY(-1px);
+  filter: brightness(1.03);
+}
+
+/* Cards / panels */
+.card, .panel, .box{
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+/* Navbar tweak if present */
+.navbar, header.site-header{
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(4px);
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+
+
+:root{
+  --bg:#ffffff;
+  --fg:#0f172a;
+  --muted:#475569;
+  --brand:#14b8a6;
+  --brand-dark:#0f766e;
+  --card:#f8fafc;
+}
+[data-theme="dark"]{
+  --bg:#0b1220;
+  --fg:#e5e7eb;
+  --muted:#9ca3af;
+  --card:#0f172a;
+}
+html,body{background:var(--bg);color:var(--fg)}
+body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+.navbar-brand img{height:36px}
+.hero h1{font-weight:800}
+.card-hover:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.15)}
+.badge-dot{width:10px;height:10px;border-radius:999px;display:inline-block;background:var(--brand)}
+footer{border-top:1px solid rgba(148,163,184,.3)}
+#alertToast{position:fixed;right:16px;bottom:16px;z-index:1080}
+.table-fixed{table-layout:fixed}
+td,th{vertical-align:middle}
+
+
+
+/* === Responsive logo-only hero tweak (updated) === */
+.logo-hero{ padding: clamp(40px, 10vw, 120px) 16px; }
+.logo-box{ max-width: min(900px, 92vw); }
+.logo-img{
+  width: clamp(120px, 22vw, 260px);
+  height: auto;
+}
+
+
+
+/* === Compact hero (logo-sized) & fully responsive === */
+.logo-hero{
+  padding: clamp(12px, 4vw, 36px) 12px; /* reduce vertical space */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo-box{
+  padding: clamp(12px, 3vw, 24px); /* smaller inner space */
+  max-width: min(520px, 92vw);     /* keep it tight */
+}
+
+.logo-img{
+  width: clamp(72px, 12vw, 140px); /* logo-sized and responsive */
+  height: auto;
+}
